@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Jenkins Webhook Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub Webhook Demo</h1>
+        <p>This website is deployed automatically using Jenkins.</p>
+        <button onclick="showMessage()">Click Me</button>
+        <h3 id="message"></h3>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Deployment Successful!";
+        }
+    </script>
+</body>
+</html>
